@@ -32,9 +32,9 @@ Welcome to **LintCV**! LintCV is a full-stack MERN application designed to help 
 Here's a glimpse into the LintCV experience:
 
 ### 🏠 Landing & Core Pages
-| Home Page | Features |
-| :---: | :---: |
-| ![Home](screenshots/home-page.png) | ![Features](screenshots/features-page.png) |
+| Home Page (Light) | Home Page (Dark) | Features |
+| :---: | :---: | :---: |
+| ![Home Light](screenshots/home-page.png) | ![Home Dark](screenshots/home-page-dark-mode.png) | ![Features](screenshots/features-page.png) |
 
 | Pricing | FAQ |
 | :---: | :---: |
